@@ -78,7 +78,7 @@ class CodeEncodedDataSampleEvaluator(OperatorABC):
         # Compile regular expressions for different data patterns
         patterns = [
             re.compile(r"[a-zA-Z0-9+/=\n]{64,}"),  # Base64
-            re.compile(r"(?:\b(?:0x|\\x)?[0-9a-fA-F]{2}(?:,|\b\s*)){8,}"),  # Hex
+            re.compile(r"(?:\b(?:0x|\\x)?[0-9a-fA-F]{2}(?:\s*,\s*|\b\s*)){8,}"),  # Hex
             re.compile(r"(?:\\u[0-9a-fA-F]{4}){8,}")  # Unicode
         ]
         
